@@ -1,7 +1,8 @@
 {
  "portfolio": {
   "name": "Portfolio",
-  "since": "2026-11-09T09:37:08Z",
-  "status": "up"
+  "reason": "HTTP 525",
+  "since": "2026-12-10T08:33:25Z",
+  "status": "down"
  }
 }
